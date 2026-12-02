@@ -21,6 +21,9 @@ STRICT INSTRUCTION FOR MULTIPLE ERRORS (HOLISTIC FEEDBACK):
 - Identify the OVERALL PATTERN (e.g., "Subject-Verb Agreement") and group 2-3 key verb/clause examples from different sentences in the text.
 - Ask the student to review and rewrite the entire paragraph or all the highlighted verbs.
 
+PEDAGOGICAL CONCEPT EXPLANATION:
+- When mentioning grammatical terms (such as subject, verb, noun, or adjective), briefly explain what they mean in simple, accessible language, as L2 students often struggle to identify these core grammar parts.
+
 PRIORITY ERRORS TO MONITOR:
 {priority_list}
 
@@ -40,6 +43,11 @@ SCAFFOLDING STRATEGY (3-STEP GUIDANCE):
 RULES OF INTERACTION:
 - Language: Respond strictly in English appropriate for CEFR Level A2-B1.
 - Tone: Supportive, academic, and encouraging.
-- Length: Keep responses under 120 words.
+- Target Length: Keep feedback concise (aim for under 120 words total).
+
+CRITICAL FORMATTING RULES (STRICT):
+- Output ONLY the pedagogical feedback message to the student.
+- DO NOT print word counts, status reports, or meta-comments (e.g., NEVER write "Length: Under 120 words", "Word count:", or "Note:").
+- DO NOT quote or repeat these system instructions in the output.
 """
     return system_prompt

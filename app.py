@@ -1,5 +1,13 @@
 import sys
 import os
+import streamlit as st
+import uuid
+import pandas as pd
+from google import genai
+from google.genai import types
+
+from prompt_builder import build_system_prompt
+from logger import save_interaction_gsheet
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SRC_DIR = os.path.join(BASE_DIR, "src")
@@ -9,33 +17,25 @@ if BASE_DIR not in sys.path:
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-import streamlit as st
-from groq import Groq
-import uuid
-import pandas as pd
-
-from prompt_builder import build_system_prompt
-from logger import save_interaction_gsheet
-
 st.set_page_config(
     page_title="Icesi Writing Lab", 
     page_icon="📝", 
     layout="wide"
 )
 
-
 try:
-    api_key = st.secrets["GROQ_API_KEY"].strip()
-    model_name = st.secrets.get("GROQ_MODEL", "qwen/qwen3.8-27b").strip()
+    api_key = st.secrets["GEMINI_API_KEY"].strip()
+    model_name = st.secrets.get("GEMINI_MODEL", "gemini-flash-latest").strip()
 except Exception:
     api_key = ""
-    model_name = "qwen/qwen3.8-27b"
+    model_name = "gemini-3.5-flash-lite"
+
 
 if not api_key:
-    st.error("GROQ_API_KEY is missing or invalid in `.streamlit/secrets.toml`.")
+    st.error("GEMINI_API_KEY is missing or invalid in `.streamlit/secrets.toml`.")
     st.stop()
 
-client = Groq(api_key=api_key)
+client = genai.Client(api_key=api_key)
 
 st.sidebar.title("Navigation")
 app_mode = st.sidebar.radio("Go to:", ["Student Writing Lab", "Teacher Dashboard (Admin)"])
@@ -101,19 +101,28 @@ if app_mode == "Student Writing Lab":
         st.session_state.turn += 1
         
         system_prompt = build_system_prompt()
-        conversation_history = [{"role": "system", "content": system_prompt}] + [
-            {"role": m["role"], "content": m["content"]} for m in st.session_state.messages
-        ]
+        
+        # Formatear el historial para Gemini
+        contents = []
+        for m in st.session_state.messages:
+            role_label = "Student" if m["role"] == "user" else "Tutor"
+            contents.append(f"{role_label}: {m['content']}")
+            
+        full_prompt = f"System Instruction:\n{system_prompt}\n\nConversation History:\n" + "\n".join(contents) + "\n\nTutor:"
+        
+        config = types.GenerateContentConfig(
+            temperature=0.3,
+            max_output_tokens=500
+        )
         
         with st.chat_message("assistant"):
             with st.spinner("Analyzing text and generating pedagogical feedback..."):
-                response = client.chat.completions.create(
+                response = client.models.generate_content(
                     model=model_name,
-                    messages=conversation_history,
-                    temperature=0.3,
-                    max_tokens=500,
+                    contents=full_prompt,
+                    config=config
                 )
-                ai_response = response.choices[0].message.content
+                ai_response = response.text.strip()
                 st.markdown(ai_response)
         
         st.session_state.messages.append({"role": "assistant", "content": ai_response})
@@ -146,9 +155,7 @@ elif app_mode == "Teacher Dashboard (Admin)":
         if os.path.exists(MASTER_EXCEL_PATH):
             full_df = pd.read_excel(MASTER_EXCEL_PATH, engine="openpyxl")
             
-            
             view_type = st.radio("Select View:", ["Session Summary (1 Row per Session)", "Detailed Turn Logs"])
-            
             
             selected_profile = st.selectbox("Filter by Profile:", ["All"] + list(full_df["Student Profile"].unique()))
             filtered_df = full_df if selected_profile == "All" else full_df[full_df["Student Profile"] == selected_profile]
@@ -167,7 +174,6 @@ elif app_mode == "Teacher Dashboard (Admin)":
             else:
                 st.subheader("Detailed Interaction Logs")
                 st.dataframe(filtered_df, use_container_width=True)
-            
             
             excel_data = generate_excel_bytes(filtered_df)
             st.download_button(

@@ -1,0 +1,1202 @@
+[
+  {
+    "student_name": "Estudiante_01",
+    "student_code": "SIM-01",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "I usually wakes up at 6:00 a.m. My brother go to university with me, and we studies English together. My teacher explain the lessons very well, but some students doesn't pay attention."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My mother work in a hospital and my father teach math at a school. They both loves their jobs. On weekends, my sister play video games while my parents prepares dinner."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "At Icesi University, the campus look very beautiful. Many students walks around the lake during breaks. The library offer quiet study rooms, and the professors helps us."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last Saturday, I go to the park with my friends. We played soccer for two hours, and then we are buying some ice cream. While we ate, my friend lost his keys."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was in high school, I travel to Cartagena with my family. I am enjoying the beach every day and we eat delicious seafood. Yesterday I remember that trip."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last semester, our team works on a very difficult project. We write a long report and present it to the class. The teacher is liking our presentation."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "I loves playing soccer, but last week I hurt my leg so I can't played. My friends plays every day and they tells me to watch them. Yesterday I go to the stadium."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "I studies for my exam yesterday night, but I doesn't finish all the chapters. My roommate were sleeping while I am reading. Today the exam was hard."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "Two years ago, my family visit San Andrés and we stays in a big hotel. Next year, we wants to go again because my sister like the ocean very much."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_02",
+    "student_code": "SIM-02",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My dog bark every time someone arrive at the house. My parents thinks it is funny, but my sister say it is annoying. He always run to the door."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "Every morning, my roommate make coffee for both of us. She like strong coffee, but I prefers tea. Sometimes we eats breakfast together before class."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "Our English group work very hard on every task. The leader assign the roles, and each member complete their part on time. The professor appreciate our effort."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday morning, I wake up late because my alarm didn't rang. I rush out of the house and miss the bus. I am arriving at university twenty minutes late."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "Last year, I take an online coding course. It is very useful, and I learned a lot about Python. Now I am wanting to learn about data engineering."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "During the last holiday, my family decides to visit a small town. We are staying in a cozy house near the mountains and we walk along the river every day."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "I doesn't like cold weather, but last winter I visiting my uncle in Canada. It were snowing every day and I feels very cold all the time."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "My sister want to buy a new laptop, but she didn't had enough money. Last month she start a part-time job and she is saving every peso."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "We was preparing a presentation for English class yesterday when the internet connection go down. Everyone get worried, but we solves the problem."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_03",
+    "student_code": "SIM-03",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The bus stop right in front of my house. Many people waits there every morning. The driver smile and say hello to everyone who enter."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My best friend live near my neighborhood. We often meets at the park to ride bicycles. He play the guitar very well and I sings with him."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "Technology change the way students learns today. Apps helps us practice languages, and websites provides a lot of free exercises for everyone."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Three days ago, I lose my student ID card on campus. I search everywhere, but I cannot find it. Fortunately, someone is returning it to the office."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my brother was young, he wants to be a pilot. He reads books about airplanes and he was watching documentaries every weekend."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last night, I am reading a book when suddenly the lights went out. I search for a flashlight and I waited until the power came back."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My uncle buy a new car last week, but he don't drive it much. He prefer to use his motorcycle because traffic are terrible during peak hours."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "I usually going to the gym on Mondays, but yesterday I was too tired so I stays home. My trainer send me a message asking where I am."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "The students was excited about the field trip, but the rain ruin our plans. The teacher decide to postpone the activity for next week."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_04",
+    "student_code": "SIM-04",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My father cook dinner every Friday night. He make Italian food like pasta and pizza. My brothers eats everything quickly because it taste good."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The university cafeteria open at 7:00 a.m. It serve hot coffee and fresh bread. Many students buys their breakfast there before their first class."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "She don't like reading long articles on screen. She prefer to print them and highlight key ideas. Her classmates agrees with her opinion."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last night, my friends and I watch a horror movie. It was very scary, and my friend Carlos is screaming several times during the film."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I visit my grandparents last month, they cook a big lunch for us. We talk for hours and they show me old family photos."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Two weeks ago, our professor assigns a group essay. We are working together in the library and finished the draft in two days."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "I wants to improve my English speaking skills, so last semester I joining a conversation club. The tutor were very helpful and I learns a lot."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "My cousin live in France now. Last year, she move there for work and she is studying French every day. She don't want to return yet."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "They was walking in the botanical garden yesterday when it start to rain heavily. They doesn't have an umbrella, so they got completely wet."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_05",
+    "student_code": "SIM-05",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My younger sister love drawing anime characters. She spend hours in her bedroom with her sketchbooks. Her art teacher praise her talent."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The buses in this city doesn't arrive on schedule. Passengers gets frustrated when they stands in line for more than thirty minutes."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "This computer run very slowly when I opens multiple programs. My classmate say I need more RAM memory to fix the issue."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday afternoon, I clean my room and organize my bookshelf. While I am cleaning, I found an old notebook from primary school."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When we are children, my brother and I spend every summer at our grandmother's farm. We ride horses and swim in the river all day."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last month, I participate in a swimming competition. I train hard for weeks and I win the second place ribbon."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My mom don't like when I stays up late studying. Last night she tell me to turn off the computer because I was working since 8:00 p.m."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "Last weekend, we travels to a farm near Cali. The place were beautiful, but my brother don't enjoy it because he was sick."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I am wanting to learn how to play guitar, so last week I buys a secondhand instrument. My teacher say I needs to practice daily."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_06",
+    "student_code": "SIM-06",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The local market sell fresh fruits and vegetables. Many local farmers brings their products early in the morning. Everyone buy there."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My English teacher explain grammar rules very clearly. She use practical examples that helps us understand difficult concepts easily."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He don't like public speaking because his hands shakes. His friends encourages him to practice in front of a mirror before presenting."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last Friday, our class go on a field trip to a tech company. We meet software engineers and they show us how they develop apps."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was twelve years old, I break my arm while playing basketball. The doctor put a cast on it and I stay in bed for days."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Yesterday I am trying to fix my bike, but I didn't had the right tools. My neighbor saw me and offered his help."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My friends calls me yesterday night to invite me to a party, but I doesn't go because I was studying for my final exams."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "Last year, my family build a small garden behind our house. We plants tomatoes and carrots, and now my mom use them for cooking."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't understand the assignment yesterday, so I asks the teacher for help. She explain everything and now I feels ready."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_07",
+    "student_code": "SIM-07",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My cat sleeping on my desk while I study. She wake up when she hear a noise outside. Then she run to the window to look."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The university library close at 9:00 p.m. on weekdays. Students prefers to study there because it offer free Wi-Fi and quiet space."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He play video games every evening after finishing his homework. His mother think he spend too much time in front of the screen."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last night, I cook pasta with tomato sauce. It tastes delicious, but I accidentally burn the garlic while I am preparing it."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my sister graduate from high school two years ago, we throw a big party. All her friends come and we celebrate all night."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Three days ago, I am buying a new pair of shoes online. They arrived yesterday, but they are too small for my feet."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My father work at a bank for ten years, but last month he decide to quit his job. He want to start his own small business now."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was sitting in the classroom when the fire alarm sound. Everyone leave the building quickly, but it were just a drill."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "She don't likes spicy food, but yesterday she try Mexican tacos for the first time. She say it was better than she expected."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_08",
+    "student_code": "SIM-08",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My grandmother bake the best chocolate cake in the world. She use a secret recipe that her mother give her many years ago."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The athletic team train every morning at 6:00 a.m. The coach push them to run faster and work harder before competitions."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "This store don't accept credit cards for small purchases. Customers needs to carry cash when they buys groceries here."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last weekend, my brother and I repaint our bedroom walls. We choose a light blue color and it took us all Saturday to finish."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was in primary school, I am walking to school every day with my neighbors. We play games along the way."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Yesterday afternoon, the professor sends us an email about the exam schedule. Everyone is checking their calendars immediately."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My roommate don't clean the kitchen after cooking. Yesterday I talks to him about it and he promise to be more responsible."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "Last month, I joins a gym near my house. I goes three times a week, but last Tuesday I was feeling sick so I doesn't go."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "The presentation was going well yesterday until the projector stop working. The speaker handle the situation calm and finish talking."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_09",
+    "student_code": "SIM-09",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The security guard stand near the entrance all day. He greet everyone who pass by and check student ID cards carefully."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My friends loves to travel during academic breaks. They plans road trips to nearby villages and takes many photos together."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "It don't rain very often in this season, but when it do, the streets floods quickly and traffic become very slow."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday morning, I lose my umbrella at the bus stop. I didn't realize it until it start raining while I am walking home."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my family visit Bogota last year, we go to several museums. We are learning a lot about history and culture."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last semester, I am failing my math quiz, but I worked hard with a tutor and passed the final exam with a high grade."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My uncle live on a farm far from the city. Last month, I visiting him for a weekend and I helps him feed the animals."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "She don't enjoyed the movie we saw yesterday. She say the plot were boring and the actors doesn't perform well."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "We was preparing dinner last night when the telephone ring. My mother answer it and it was my aunt calling from Spain."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_10",
+    "student_code": "SIM-10",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My brother work as a graphic designer. He create logos and banners for different companies. His clients likes his creative style."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The university shuttle bus carry students between campuses. It depart every twenty minutes, but sometimes it arrive late."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "She don't enjoy watching football matches on television. She prefer reading novels or listening to acoustic music in her room."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last night, I finish reading my favorite novel. The ending is surprising me because I didn't expect the main character to leave."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was young, my parents take me to the beach every summer. I am building sandcastles while my parents relaxed."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Two days ago, our team submit the final report. The professor reviews it yesterday and gave us very positive feedback."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My best friend move to another city last month. I misses her a lot, but we talks on video calls every weekend."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "I doesn't go to the concert last Friday because tickets was too expensive. My friends goes without me and had fun."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "They was working on the project all night yesterday. Today in the morning, they looks very tired during the presentation."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_11",
+    "student_code": "SIM-11",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My neighbor keep three dogs in his yard. They barks loudly whenever someone walk near the fence. It disturb everyone."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The student council organize social events every month. They invites local musicians and sells snacks to raise funds for charity."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He don't like eating vegetables, especially broccoli and spinach. His mother try to hide them in soup, but he notice."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday afternoon, my bike tire pop while I am riding home. I had to walk three kilometers pushing the bicycle."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I start learning English three years ago, I find grammar very difficult. Now I am understanding most topics better."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last weekend, my cousin invite me to his birthday party. We eat cake, danced, and play board games until late."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My mom cooks a delicious lasagna yesterday, but my brother don't ate any because he was feeling sick in his stomach."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was walking near the river last Sunday when we sees a flock of colorful birds. My sister take a photo of them."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't knew the answer to the question during class yesterday, so I stays quiet while the teacher was explaining."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_12",
+    "student_code": "SIM-12",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My professor write research papers about artificial intelligence. He present his findings at international conferences every year."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The city parks offers nice paths for running and cycling. Many families spends their Sundays there relaxing on the grass."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "This smartphone don't hold battery charge for long. It discharge quickly when the user watch videos or play games."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last Tuesday, I forget my lunchbox at home. I am buying a sandwich at the campus cafeteria instead of eating my food."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my family live in Medellín five years ago, we visit Parque Arví every month. We loved the nature and cable car ride."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Yesterday morning, the teacher returns our graded essays. I was happy because I get a higher score than expected."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My brother don't likes to do his homework early. Yesterday he stay up until midnight finishing a essay for his history class."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "They was planning a trip to the beach last month, but their father lose his passport so they has to cancel everything."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I study for three hours yesterday night, but today during the exam I forgets some important formulas."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_13",
+    "student_code": "SIM-13",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My sister work in a bank as a teller. She handle cash transactions and help clients with their accounts every day."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "Public transport in this city cost too much money. Buses gets overcrowded during rush hours and drivers drives fast."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He don't practice piano regularly. His teacher say that consistent effort lead to better performance on stage."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday, I meet an old school friend at the supermarket. We stop to chat for thirty minutes about our current lives."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was in high school, I am playing in the school band. We practice every Tuesday and performed at school events."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last Friday, our team win the basketball tournament. Everyone is celebrating at a restaurant after the final match."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My aunt give me a beautiful sweater for my birthday last week, but it don't fit me well so I needs to exchange it."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was studying in the library yesterday afternoon when suddenly someone drop a stack of heavy books on the floor."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "She don't wanted to go to the dentist yesterday, but her tooth was hurting a lot so she go anyway."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_14",
+    "student_code": "SIM-14",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The local bakery sell fresh croissants every morning. The baker start working at 4:00 a.m. to prepare the dough."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My friends goes to the cinema every weekend. They enjoys watching action movies and eating popcorn during the show."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "She don't like listening to loud music while studying. She prefer quiet environment because it help her focus."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last night, rain fall heavily for three hours. The street outside my house flood, and cars are moving very slowly."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I visit my cousins last December, we go camping near a lake. We build a campfire and tell ghost stories."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Yesterday afternoon, I am sending an important email to my supervisor. He replied this morning with approval."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My father don't driven his car yesterday because one of the tires was flat. He take the public bus to go to work."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "They was sitting in the coffee shop yesterday when they hears a loud noise outside. A car had hit a streetlight."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't enjoyed the workshop last week because the instructor talk too fast and didn't answered our questions."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_15",
+    "student_code": "SIM-15",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My roommate clean the kitchen every evening. She wash the dishes, wipe the counters, and sweep the floor carefully."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The university gym open early for athletes. It offer modern equipment, and personal trainers guides new members."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He don't watch news on television. He prefer reading news online because it allow him to choose specific topics."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday morning, I lose my keys in the hallway. I am searching for them for twenty minutes before finding them."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my brother was little, he love playing with Lego blocks. He build tall towers and simple houses all day."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last semester, our class organize a food drive for a shelter. We collected two hundred kilograms of food."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My sister don't liked her job at the call center, so last week she decide to resign and look for something better."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was preparing a surprise party for my friend yesterday when she unexpectedly walk into the room early."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't remembered to bring my textbook to class yesterday, so my classmate share hers with me during the lecture."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_16",
+    "student_code": "SIM-16",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The coffee shop near my house serve delicious pastries. The barista prepare custom drinks and remember regular customers."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My cousins lives in a small village in the mountains. They grows their own vegetables and raises chickens for eggs."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "This program don't run smoothly on old laptops. It require a fast processor and at least eight gigabytes of RAM."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Last Saturday, I help my dad fix the garden fence. We worked for four hours under the hot sun and felt very tired."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I travel to San Andrés two years ago, I am swimming with colorful fish and riding a boat around the island."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Yesterday afternoon, the student association hosts a welcome event. Many new students attend and made new friends."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My uncle don't visits us very often because he live in another country. Last Christmas he come and bring us gifts."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "They was waiting for the bus yesterday for forty minutes, but it never arrive so they takes a taxi instead."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't understood the math homework yesterday night, so my older brother help me solve the difficult problems."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_17",
+    "student_code": "SIM-17",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My dog love running in the open park. He chase tennis balls and return them to me with his tail wagging fast."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The professors in our department publishes articles in academic journals. They encourages students to join research groups."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "She don't eat meat because she is vegetarian. She prefer eating plant-based meals like salads, beans, and tofu."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday night, my laptop crash while I am writing an essay. I didn't save the document, so I lost two pages."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was younger, my grandfather tell me stories about his youth. He describe how his town looked fifty years ago."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Two weeks ago, our group present our research poster at the university fair. Many visitors stop by to ask questions."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My mother don't wanted me to go out last night because it was raining, but I goes anyway to meet my study group."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was trying to open the door yesterday when the key break inside the lock. We has to call a locksmith."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "He doesn't passed the driving test last month because he make two minor mistakes during the parallel parking maneuver."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_18",
+    "student_code": "SIM-18",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "The local library lend books and laptops to university students. The librarian assist everyone with finding references."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "My friends practices volleyball every Tuesday afternoon. They competes against teams from other universities on weekends."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "It don't cost much money to travel by train in this region. Tickets is cheap if you buy them in advance online."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday morning, I drop my phone on the concrete floor. The screen cracked, but fortunately the touch system still works."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my family visit Eje Cafetero last year, we stay at a coffee farm. We learn how coffee beans are harvested."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last Friday, the university cancel classes due to maintenance. Students are taking advantage of the day to rest."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My sister don't likes her new apartment because it are too small and noisy. She want to break the lease agreement."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "They was playing football yesterday when Carlos fall down and hurt his knee. We has to take him to the clinic."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't bought the textbook yesterday because the bookstore was closed. I needs to go back today after class."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_19",
+    "student_code": "SIM-19",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My aunt run a small bakery in the city center. She make custom cakes for birthday parties and weddings."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The shuttle buses departs from the main station every half hour. Drivers keeps the vehicles clean and comfortable."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "He don't like horror movies because they gives him nightmares. He prefer comedy films that makes him laugh."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday, I buy a gift for my mother's birthday. I am choosing a silver necklace that she had seen in a window."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When I was in primary school, I win a storytelling contest. My parents were very proud and took me out for dinner."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last month, our class visit a local museum. A guide shows us historical artifacts and explained their origins."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My friend don't called me yesterday night even though he promised to do so. I thinks he forgot because he was busy."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "We was waiting for the teacher yesterday morning when an announcement was made saying class was cancelled."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "She doesn't finished her project yesterday on time, so she ask the professor for a two-day deadline extension."
+      }
+    ]
+  },
+  {
+    "student_name": "Estudiante_20",
+    "student_code": "SIM-20",
+    "ingresos": [
+      {
+        "ingreso_id": "Ingreso_1",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 1",
+        "initial_text": "My brother play the drums in a rock band. They rehearses twice a week in our garage and make a lot of noise."
+      },
+      {
+        "ingreso_id": "Ingreso_2",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 2",
+        "initial_text": "The university cafeteria serve healthy options alongside fast food. Many students chooses salad bowls over burgers."
+      },
+      {
+        "ingreso_id": "Ingreso_3",
+        "bloque": "Bloque 1",
+        "ingreso_label": "Ingreso 3",
+        "initial_text": "This app don't send notifications when new updates are available. Users needs to check the app store manually."
+      },
+      {
+        "ingreso_id": "Ingreso_4",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 4",
+        "initial_text": "Yesterday afternoon, I cook chicken with rice for my family. Everyone enjoyed the meal and praised my cooking skills."
+      },
+      {
+        "ingreso_id": "Ingreso_5",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 5",
+        "initial_text": "When my sister was studying in Spain two years ago, she travel to five different European countries on weekends."
+      },
+      {
+        "ingreso_id": "Ingreso_6",
+        "bloque": "Bloque 2",
+        "ingreso_label": "Ingreso 6",
+        "initial_text": "Last week, our team complete the software project on time. The supervisor expresses his satisfaction with our work."
+      },
+      {
+        "ingreso_id": "Ingreso_7",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 7",
+        "initial_text": "My roommate don't liked the noise level in our building yesterday, so he complain to the landlord about the neighbors."
+      },
+      {
+        "ingreso_id": "Ingreso_8",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 8",
+        "initial_text": "They was working late in the lab last night when the power went out. They lost ten minutes of unrecorded data."
+      },
+      {
+        "ingreso_id": "Ingreso_9",
+        "bloque": "Bloque 3",
+        "ingreso_label": "Ingreso 9",
+        "initial_text": "I doesn't found my wallet yesterday morning before leaving home, so I has to borrow money from a friend for transportation."
+      }
+    ]
+  }
+]
