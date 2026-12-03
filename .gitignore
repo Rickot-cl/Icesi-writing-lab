@@ -2,3 +2,14 @@
 data/logs_simulaciones/
 __pycache__/
 echo "*.pyc" >> .gitignore
+# Credenciales privadas
+.streamlit/google_keys.json
+.streamlit/secrets.toml
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
