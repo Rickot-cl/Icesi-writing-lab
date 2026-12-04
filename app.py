@@ -7,7 +7,7 @@ from google import genai
 from google.genai import types
 
 from src.prompt_builder import build_system_prompt
-from logger import save_interaction_gsheet
+from src.logger import save_interaction_gsheet
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SRC_DIR = os.path.join(BASE_DIR, "src")
