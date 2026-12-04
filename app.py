@@ -6,7 +6,7 @@ import pandas as pd
 from google import genai
 from google.genai import types
 
-from prompt_builder import build_system_prompt
+from src.prompt_builder import build_system_prompt
 from logger import save_interaction_gsheet
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
